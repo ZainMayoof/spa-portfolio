@@ -5,7 +5,7 @@ const profileData = {
   name: "Zain Mayoof",
   title: "Full-Stack Software Engineer",
   summary:
-    "I am a Full-Stack Software Engineer and final-year Computer Science student at the American University of Bahrain with professional experience at CERN. My background spans full-stack development, database systems, IT infrastructure, artificial intelligence, and embedded systems. I am passionate about developing innovative, practical solutions that address real-world challenges.",
+    "I am a Full-Stack Software Engineer and final-year Computer Science student at the American University of Bahrain. My background spans full-stack development, database systems, IT infrastructure, artificial intelligence, and embedded systems.",
   location: "Bahrain",
   email: "zainaqeelmayoof@gmail.com",
   phone: "+973 39404492",
@@ -57,7 +57,7 @@ const profileData = {
     },
     {
       name: "Interactive LED Matrix Display",
-      context: "MIT — Advanced Level Workshop",
+      context: "MIT - Advanced Level Workshop",
       techStack: ["Arduino MEGA", "C++", "MPR121", "I2C"],
       description:
         "Engineered a 6×6 interactive LED matrix display using MPR121 capacitive sensors and I2C communication. Won the People's Choice award and was interviewed on Bahrain Live TV.",
@@ -65,7 +65,7 @@ const profileData = {
     },
     {
       name: "Smart Kick Game",
-      context: "MIT — Wearable Technology Workshop",
+      context: "MIT - Wearable Technology Workshop",
       techStack: ["Arduino UNO", "C++", "MPU6050", "NEMA 17", "L298N"],
       description:
         "Developed a hand motion-controlled game integrating motion sensors, stepper motors, and motor drivers. Won the Best Technical Design award.",
@@ -97,12 +97,11 @@ const profileData = {
     { name: "AWS Pentesting", issuer: "EC-Council", year: 2024 },
   ],
   achievements: [
-    "Product of the Year — INJAZ Bahrain",
-    "Best Financial Performance — BBK",
-    "People's Choice Award — MIT Advanced Level Workshop",
-    "Best Technical Design Award — MIT Wearable Technology Workshop",
-    "Featured on Bahrain Live TV",
-    "Honor Roll — Modern Knowledge School",
+    "Product of the Year - INJAZ Bahrain",
+    "Best Financial Performance - BBK",
+    "People's Choice Award - MIT Advanced Level Workshop",
+    "Best Technical Design Award - MIT Wearable Technology Workshop",
+    "2nd Place GSR Hackathon - Smart Cool",
   ],
 };
 
@@ -154,7 +153,7 @@ function renderAbout() {
      <h2>Certifications</h2>
      <ul>
       ${profileData.certifications
-       .map(cert => `<li>${cert.name} — ${cert.issuer}, ${cert.year}</li>`)
+       .map(cert => `<li>${cert.name} - ${cert.issuer}, ${cert.year}</li>`)
        .join("")}
      </ul>
      <h2>Achievements</h2>
